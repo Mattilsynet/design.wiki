@@ -43,7 +43,7 @@ Ikke alt som etterspørres bør inn i designsystemet. Designsystemet bør inneho
 
 ## Avhengigheter
 
-- Leaflet bruker bevisst `v2-alpha`.
+- Leaflet bruker bevisst `v2-alpha`, ikke oppdater denne med mindre de kommer med v2 uten alpha
 - Grunnen er at denne versjonen har bedre DOM-ytelse enn alternativene vi har vurdert.
 - Ikke nedgrader eller bytt versjon uten å undersøke konsekvensene først.
 
