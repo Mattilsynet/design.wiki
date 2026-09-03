@@ -98,3 +98,10 @@ Når variabler bygges eller eksponeres, mappes navnene slik:
 10. Trykk på siste tag, fyll inn release notes og trykk "Create release"
    - Se eksempel-formatering: https://github.com/Mattilsynet/design/releases/tag/1.0.7
 11. Publiser melding om release med release notes i Slack under #designsystemet
+
+
+## Kotlin
+
+For å understøtte prosjekter som bygger på JVMen, som ikke har tilgang til node. Så publiseres det en kotlin pakke til Clojars. Release workflowen til npm lager en github-hendelse etter at npm-pakken er releaset, som starter release-kotlin-workflowen. 
+
+Drikkevann er ansvarlige for forvaltningen av Kotlin-koden.
